@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --safe-area-inset-bottom: env(safe-area-inset-bottom, 20px);
+  }
+}
+
+@layer utilities {
+  .pb-safe {
+    padding-bottom: var(--safe-area-inset-bottom);
+  }
+}
+
+body {
+  @apply antialiased;
+}
