@@ -27,19 +27,19 @@ export const Medical = () => {
           <div className="p-4 grid grid-cols-2 gap-4">
             <div>
               <span className="text-xs text-zinc-500 block">Name</span>
-              <span className="font-medium text-zinc-900 dark:text-zinc-200">Alex Morgan</span>
+              <span className="font-medium text-zinc-900 dark:text-zinc-200">Gopi Pikachu</span>
             </div>
             <div>
               <span className="text-xs text-zinc-500 block">Date of Birth</span>
-              <span className="font-medium text-zinc-900 dark:text-zinc-200">Jan 12, 1995</span>
+              <span className="font-medium text-zinc-900 dark:text-zinc-200">Dec 12 2004</span>
             </div>
             <div>
               <span className="text-xs text-zinc-500 block">Weight</span>
-              <span className="font-medium text-zinc-900 dark:text-zinc-200">75 kg</span>
+              <span className="font-medium text-zinc-900 dark:text-zinc-200">52 kg</span>
             </div>
             <div>
               <span className="text-xs text-zinc-500 block">Height</span>
-              <span className="font-medium text-zinc-900 dark:text-zinc-200">180 cm</span>
+              <span className="font-medium text-zinc-900 dark:text-zinc-200">167 cm</span>
             </div>
           </div>
         </div>
@@ -52,7 +52,7 @@ export const Medical = () => {
             </h3>
           </div>
           <div className="p-4">
-            <span className="text-3xl font-bold text-zinc-900 dark:text-white">O+</span>
+            <span className="text-3xl font-bold text-zinc-900 dark:text-white">B+</span>
           </div>
         </div>
 
@@ -79,7 +79,7 @@ export const Medical = () => {
             </h3>
           </div>
           <div className="p-4">
-            <p className="text-zinc-700 dark:text-zinc-300">Asthma (Carries Inhaler)</p>
+            <p className="text-zinc-700 dark:text-zinc-300">Heart Attack (Carries Inhaler)</p>
           </div>
         </div>
       </div>
