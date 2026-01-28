@@ -22,19 +22,19 @@ export const QuickActions = () => {
       <ActionButton 
         icon={Shield} 
         label="Police" 
-        number="911" 
+        number="100" 
         color="bg-blue-600 shadow-lg shadow-blue-600/20" 
       />
       <ActionButton 
         icon={Stethoscope} 
         label="Ambulance" 
-        number="911" 
+        number="108" 
         color="bg-red-500 shadow-lg shadow-red-500/20" 
       />
       <ActionButton 
         icon={Flame} 
         label="Fire Dept" 
-        number="911" 
+        number="113" 
         color="bg-orange-500 shadow-lg shadow-orange-500/20" 
       />
       <ActionButton 
