@@ -11,8 +11,8 @@ interface Contact {
 export const Contacts = () => {
   // Mock data - in real app this would come from Supabase
   const [contacts, setContacts] = useState<Contact[]>([
-    { id: '1', name: 'Mom', relation: 'Parent', phone: '+1234567890' },
-    { id: '2', name: 'John Doe', relation: 'Partner', phone: '+1987654321' },
+    { id: '1', name: 'Mom', relation: 'Parent', phone: '+9363329026' },
+    { id: '2', name: 'Friend', relation: 'Partner', phone: '+78069 63832' },
   ]);
 
   const handleDelete = (id: string) => {
